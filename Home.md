@@ -1,4 +1,15 @@
+General
+* Architecture
+* Private automobiles are completely banned.
+
 Boston
+* Downtown
+  * Pre-urban-renewal streets restored
+  * Beacon street extended to Scollay Square
+  * Faneuil Square
+    * Old European style plaza as the definitive city center of Boston
+    * Faneuil Square expanded to connect with State Street/Old State House
+    * Downtown transit hub connecting tram lines, subway lines and train station on North-South rail connector
 * Back Bay
   * Prudential Center/Hynes Convention Center turned into one giant pedestrian mall building with covered streets similar to Galleria Umberto I in Naples.
   * Infill for the trainyard that lay beneath it.
