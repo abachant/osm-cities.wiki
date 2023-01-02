@@ -52,10 +52,12 @@ Boston
 
 
 Waltham
-* The Common
-  * Paths redone in a neo-classical/baroque design emphasizing symmetry and continuity with approaching roads
-  * Town Hall Moved to center to emphasize symmetry
-  * Sightline of Lexington St leads directly to the center of the front face of the town hall
+* Downtown
+  * The Common is redone in a neo-classical/baroque design emphasizing symmetry and continuity with approaching roads.
+  * Town hall is moved to center of the Common to emphasize symmetry.
+  * Sightline of Lexington Street leads directly to the center of the front face of the town hall.
+  * Trainline is double tracked and as a result so is the station.
+  * St. Mary Church is made to be centered in a plaza in more European style.
 
 * Cedarwood
   * Followed the average arc of the radial roads of Cedarwood neighborhood and create a big neoclassical radial grid surrounding and mixing in
@@ -63,7 +65,8 @@ Waltham
   * Even Weston St, which is independent, tastefully mixes in and out of line with radial grid as passes through.
 
 * Brandeis
-  * Brandeis mixes in with the radial plan of Cedarwood. 
+  * Brandeis mixes in with the radial plan of Cedarwood.
+  * Even the trainline's curve is made to follow the curve of Cedarwood's radial plan.
   * The Theatre turned out to be the center of the circle (purely by coincidence too or atleast it was close enough that it didn't need to be moved far).
   * Campus is expanded with new buildings added.
   * Larger Loop rd that blends in and out of mix with the radial grid.
@@ -74,9 +77,23 @@ Waltham
 * Banks Square
   * Banks Square turned into an actual plaza instead of an intersection
   * Becomes a transit hub of tram
+  * Maple street connects to South Street to make the artery connect directly to Banks Square.
+    * Something similar was planned and almost done in real life.
+    * 
   * Radial grid tastefully mixes in with edges of Banks Square especially to form border with Brandeis
   * Prospect St follows a potential plan for its design and connects with South st at the intersection of Main and Weston to form an emphasized node/plaza.
-  * Nipper Maher Park is slightly expanded 
+  * Nipper Maher Park is slightly expanded.
+  * Riverview Station is revived.
+
+  * Prospect Park
+    * Prospect Park is expanded to Winter Street on the North.
+    * Bear Hill Road is adjusted to connect to Wyman Street and the intersection of Main Street and Stow Street. 
+    * Bear Hill Road becomes the western bounds of Prospect Park.
+    * The hill was never excavated along Border Road and maintained its natural topography.
+    * Summit Avenue is extended from Cedarwood to serve as the eastern bounds of Prospect Park by following the topography of the mountain to keep all relatively flat areas as part of the city and the hilly sections are ceded to Prospect Park.
+    * Totten Pond Road no longer exists and wasn't excavated from the hill.
+    * The ski slope is reopened and extended to the peak.
+    * The chairlift and ski slope is expanded to the south so that it connects to the train station on the south for ease of access.
 
 * Brookline
   * Beacon st retains same trajectory is it had in back bay, cutting a straight line through Brookline.
