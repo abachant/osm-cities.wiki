@@ -122,6 +122,7 @@ Cambridge
 Route 128/Greater Boston Ring Road
   * Instead of being a highway, Route 128 is made to be an arterial ring road that connects the hubs of the suburbs surrounding downtown.
   * Forms the general border of the Greater Boston.
+
 | Outline (North to South) |
 | :---: |
 | Nahant |
