@@ -119,6 +119,17 @@ Cambridge
     * Magazine Street extended by new bridge across Charles to connect with Pleasant Street for artery to Coolidge Corner.
     * Angle of Albany st and adjacent roads made parallel with Vassar st/railway line
 
+Watertown
+  * Watertown Square expanded and extended across the Charles.
+  * Watertown Street adjusted to connect directly with Mount Auburn Street at Watertown Square.
+  * Spring Street widened and connected to Common Street to serve as artery to Belmont Center.
+  * Grids of western Watertown organized into more rational pattern.
+  * Orchard Street moved to create a more triangular square at the intersection with Belmont Street and Lexington Street.
+  * Orchard Street also extend eastward to Walnut Street to connect with School Street near Arsenal Street.
+  * School Street rerouted through and combined with Lewis Road to serve as a continuous artery to Belmont Center.
+  * School Street extend across the river the connect with Bigelow Street to serve as artery to Oak Square.
+  * North Beacon Street straightened to give more room for the riverfront path.
+
 Route 128/Greater Boston Ring Road
   * Instead of being a highway, Route 128 is made to be an arterial ring road that connects the hubs of the suburbs surrounding downtown.
   * Forms the general border of the Greater Boston.
