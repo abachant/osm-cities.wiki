@@ -27,15 +27,28 @@ Boston
 | <figcaption>Les Halles</figcaption> |
 
   * Infill for the trainyard that lay beneath it.
+  * Hereford Street moved west to extend Dalton Street and maintain similar length x width ratio of other neighboring blocks
+  * Hemenway Street restored to go all the way to Commonwealth Avenue.
+  * Dartmouth Street extended across the Charles by a new bridge to connect with Kendall Square in Cambridge.
+  * Columbus Avenue and Huntington Avenue made perfectly parallel and perpendicular streets organized into a more coherent grid.
+  * Southwest Corridor trainline made to be perfectly in the center of Huntington Avenue and Columbus Avenue.
+  * Southwest Corridor Park organized into a uniform path.
+  * Streets near Westland Avenue organized into a more coherent grid that is symmetrical with Westland Avenue as their axis.
+  * Trinity Church moved to be out of the way of Huntington Avenue's right of way.
+  * Storrow Lagoon removed to keep the river front uniform. 
 * Fenway-Kenmore
   * Grid of Back Bay extended into Fenway-Kenmore
   * Brookline Ave rerouted to South Huntington Ave
   * Storrow Drive removed and replaced with waterfront path and the blocks facing it are expanded to the dimensions of the other blocks in the area and are able to actually face the waterfront.
+  * Train line adjusted to be perpendicular with Charlesgate and in the center of Landsdowne Street and Newbury Street
   * Back Bay Fens
     * Back Bay Fens expanded.
     * Westland Gate adjusted to be a symmetrical curved opening.
     * Bowker Overpass and other superfluous roads removed.
     * After reaching Boylston Street the Muddy River is centered within Charlesgate and stylized with lagoons reminiscent of the now removed Storrow Lagoon included a delightful circle/plaza at its intersection with Commonwealth Ave.
+  * Brookline Avenue removed.
+  * Boylston Street rerouted to head along similar path of Brookline Avenue but instead connect down to South Huntington Avenue.
+  * Van Ness Street adjusted to align perfectly with eastern Newbury Street.
 
 
 Waltham
@@ -68,6 +81,15 @@ Waltham
 * Brookline
   * Beacon st retains same trajectory is it had in back bay, cutting a straight line through Brookline.
 
+* Allston
+  * Brigthon Avenue adjusted so it remains centered with its connection to Commonwealth Avenue.
+  * Train line adjusted to be perfectly parallel with Brighton Avenue and then parallel with the riverfront near the Magazine Street Bridge.
+  * Boston Landing train station replaced by Allston Station near the intersection of Harvard Avenue and Cambridge Street.
+  * North Harvard Street connected to Harvard Avenue by widening Franklin Street in order to serve as artery from Harvard Square to Coolidge Corner.
+  * Harvard Campus
+    * Circular design systematized.
+
+
 * South Boston
   * Thomas Park and Telegraph rd made symmetrical and centered within the grid.
   * West 8th st combined with Telegraph rd to and connected with Malden st via a bridge from the intersection of Old Colony Ave and Dorchester Ave to form a secondary artery/tram line
@@ -77,7 +99,7 @@ Cambridge
     * Galaxy plaza connects with Dartmouth st from a new bridge over the Charles
   * Cambridgeport
     * Entire grid as been normalized to be perfectly perpendicular and parallel
-    * Magazine st extended across river to connect with Pleasant st for artery to Coolidge Corner
+    * Magazine Street extended by new bridge across Charles to connect with Pleasant Street for artery to Coolidge Corner.
     * Angle of Albany st and adjacent roads made parallel with Vassar st/railway line
 
   
