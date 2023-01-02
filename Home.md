@@ -21,10 +21,11 @@ Boston
 * Fenway-Kenmore
   * Grid of Back Bay extended into Fenway-Kenmore
   * Brookline Ave rerouted to South Huntington Ave
-  * Back Bay Fens expanded
-  * Westland Gate adjusted to be a symmetrical curved opening
-  * Charlesgate and other superfluous roads removed
-  * After reaching Boylston Street the Muddy River is 
+  * Back Bay Fens
+    * Back Bay Fens expanded
+    * Westland Gate adjusted to be a symmetrical curved opening
+    * Charlesgate and other superfluous roads removed
+    * After reaching Boylston Street the Muddy River is centered within Charlesgate and stylized with lagoons reminiscent of the now removed Storrow Lagoon included a delightful circle/plaza at its intersection with Commonwealth Ave
 
 
 Waltham
