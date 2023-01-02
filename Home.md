@@ -17,6 +17,7 @@ Boston
     * Expanded even beyond old South Station site.
 * Back Bay
   * Prudential Center/Hynes Convention Center turned into one giant pedestrian mall building with covered streets similar to Galleria Umberto I in Naples or the old Les Halles in Paris.
+
 | ![image](https://user-images.githubusercontent.com/17188599/210209589-dd157fb3-c013-4f5c-aec6-f629d57ccbef.png) |
 | :---: |
 | <figcaption>Interior of Galleria Umberto I</figcaption> |
