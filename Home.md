@@ -16,16 +16,19 @@ Boston
   * South Station
     * Expanded even beyond old South Station site.
 * Back Bay
-  * Prudential Center/Hynes Convention Center turned into one giant pedestrian mall building with covered streets similar to Galleria Umberto I in Naples.
+  * Prudential Center/Hynes Convention Center turned into one giant pedestrian mall building with covered streets similar to Galleria Umberto I in Naples or the old Les Halles in Paris.
+![image](https://user-images.githubusercontent.com/17188599/210209468-907289a9-931a-4345-972a-96474fb5fd4e.png)
+
   * Infill for the trainyard that lay beneath it.
 * Fenway-Kenmore
   * Grid of Back Bay extended into Fenway-Kenmore
   * Brookline Ave rerouted to South Huntington Ave
+  * Storrow Drive removed and replaced with waterfront path and the blocks facing it are expanded to the dimensions of the other blocks in the area and are able to actually face the waterfront.
   * Back Bay Fens
-    * Back Bay Fens expanded
-    * Westland Gate adjusted to be a symmetrical curved opening
-    * Charlesgate and other superfluous roads removed
-    * After reaching Boylston Street the Muddy River is centered within Charlesgate and stylized with lagoons reminiscent of the now removed Storrow Lagoon included a delightful circle/plaza at its intersection with Commonwealth Ave
+    * Back Bay Fens expanded.
+    * Westland Gate adjusted to be a symmetrical curved opening.
+    * Bowker Overpass and other superfluous roads removed.
+    * After reaching Boylston Street the Muddy River is centered within Charlesgate and stylized with lagoons reminiscent of the now removed Storrow Lagoon included a delightful circle/plaza at its intersection with Commonwealth Ave.
 
 
 Waltham
@@ -40,7 +43,8 @@ Waltham
   * Even Weston St, which is independent, tastefully mixes in and out of line with radial grid as passes through.
 
 * Brandeis
-  * Brandeis mixes in with the radial plan of Cedarwood. The Theatre turned out to be the center of the circle.
+  * Brandeis mixes in with the radial plan of Cedarwood. 
+  * The Theatre turned out to be the center of the circle (purely by coincidence too or atleast it was close enough that it didn't need to be moved far).
   * Campus is expanded with new buildings added.
   * Larger Loop rd that blends in and out of mix with the radial grid.
   * Water tower is emphasized and turned into a rotary/plaza connected to Loop rd
