@@ -119,6 +119,19 @@ Cambridge
     * Magazine Street extended by new bridge across Charles to connect with Pleasant Street for artery to Coolidge Corner.
     * Angle of Albany st and adjacent roads made parallel with Vassar st/railway line
 
+Route 128/Greater Boston Ring Road
+  * Instead of being a highway, Route 128 is made to be an arterial ring road that connects the hubs of the suburbs surrounding downtown.
+  * Forms the general border of the Greater Boston.
+| Outline (North to South) |
+| :--: |
+| Nahant |
+| Lynn |
+| Saugus |
+
+
+  
+
+
   
 
 
