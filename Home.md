@@ -21,6 +21,7 @@ Boston
 <figcaption>Interior of Galleria Umberto I</figcaption>
 
 | ![image](https://user-images.githubusercontent.com/17188599/210209468-907289a9-931a-4345-972a-96474fb5fd4e.png) |
+| --- |
 | <figcaption>Les Halles</figcaption> |
 
   * Infill for the trainyard that lay beneath it.
