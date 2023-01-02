@@ -85,15 +85,15 @@ Waltham
   * Nipper Maher Park is slightly expanded.
   * Riverview Station is revived.
 
-  * Prospect Park
-    * Prospect Park is expanded to Winter Street on the North.
-    * Bear Hill Road is adjusted to connect to Wyman Street and the intersection of Main Street and Stow Street. 
-    * Bear Hill Road becomes the western bounds of Prospect Park.
-    * The hill was never excavated along Border Road and maintained its natural topography.
-    * Summit Avenue is extended from Cedarwood to serve as the eastern bounds of Prospect Park by following the topography of the mountain to keep all relatively flat areas as part of the city and the hilly sections are ceded to Prospect Park.
-    * Totten Pond Road no longer exists and wasn't excavated from the hill.
-    * The ski slope is reopened and extended to the peak.
-    * The chairlift and ski slope is expanded to the south so that it connects to the train station on the south for ease of access.
+* Prospect Park
+  * Prospect Park is expanded to Winter Street on the North.
+  * Bear Hill Road is adjusted to connect to Wyman Street and the intersection of Main Street and Stow Street. 
+  * Bear Hill Road becomes the western bounds of Prospect Park.
+  * The hill was never excavated along Border Road and maintained its natural topography.
+  * Summit Avenue is extended from Cedarwood to serve as the eastern bounds of Prospect Park by following the topography of the mountain to keep all relatively flat areas as part of the city and the hilly sections are ceded to Prospect Park.
+  * Totten Pond Road no longer exists and wasn't excavated from the hill.
+  * The ski slope is reopened and extended to the peak.
+  * The chairlift and ski slope is expanded to the south so that it connects to the train station on the south for ease of access.
 
 * Brookline
   * Beacon st retains same trajectory is it had in back bay, cutting a straight line through Brookline.
