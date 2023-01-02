@@ -5,17 +5,26 @@ General
 Boston
 * Downtown
   * Pre-urban-renewal streets restored
-  * Beacon street extended to Scollay Square
+  * Beacon Street extended to Scollay Square
+  * Western Hanover Street rerouted through old Sudbury Street to connect with Scollay Square in more nodal way
+  * Summer Street expanded to Bowdoin Street to connect with Bowdoin Square
   * Faneuil Square
     * Old European style plaza as the definitive city center of Boston
     * Faneuil Square expanded to connect with State Street/Old State House
+    * Faneuil Hall Market expanded and adjusted to perfectly align with the center of Faneuil Hall
     * Downtown transit hub connecting tram lines, subway lines and train station on North-South rail connector
+  * South Station
+    * Expanded even beyond old South Station site.
 * Back Bay
   * Prudential Center/Hynes Convention Center turned into one giant pedestrian mall building with covered streets similar to Galleria Umberto I in Naples.
   * Infill for the trainyard that lay beneath it.
 * Fenway-Kenmore
   * Grid of Back Bay extended into Fenway-Kenmore
-  * Brookline Ave rerouted to South Huntington Ave.
+  * Brookline Ave rerouted to South Huntington Ave
+  * Back Bay Fens expanded
+  * Westland Gate adjusted to be a symmetrical curved opening
+  * Charlesgate and other superfluous roads removed
+  * After reaching Boylston Street the Muddy River is 
 
 
 Waltham
@@ -38,6 +47,8 @@ Waltham
   * Main Entrance is made symmetrical with main path a straight main path cutting through the center to
 
 * Banks Square
+  * Banks Square turned into an actual plaza instead of an intersection
+  * Becomes a transit hub of tram
   * Radial grid tastefully mixes in with edges of Banks Square especially to form border with Brandeis
   * Prospect St follows a potential plan for its design and connects with South st at the intersection of Main and Weston to form an emphasized node/plaza.
   * Nipper Maher Park is slightly expanded 
@@ -54,7 +65,7 @@ Cambridge
     * Galaxy plaza connects with Dartmouth st from a new bridge over the Charles
   * Cambridgeport
     * Entire grid as been normalized to be perfectly perpendicular and parallel
-    * Magazine st extended across river to connect with Pleasant st for artery to Coolige Corner
+    * Magazine st extended across river to connect with Pleasant st for artery to Coolidge Corner
     * Angle of Albany st and adjacent roads made parallel with Vassar st/railway line
 
   
