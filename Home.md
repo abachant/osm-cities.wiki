@@ -134,7 +134,7 @@ General
   * School Street extend across the river the connect with Bigelow Street to serve as artery to Oak Square.
   * North Beacon Street straightened to give more room for the riverfront path.
 
-Route 128/Greater Boston Ring Road
+# Route 128/Greater Boston Ring Road
   * Instead of being a highway, Route 128 is made to be an arterial ring road that connects the hubs of the suburbs surrounding downtown.
   * Forms the general border of the Greater Boston.
 
