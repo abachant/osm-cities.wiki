@@ -2,7 +2,7 @@ General
 * Architecture
 * Private automobiles are completely banned.
 
-Boston
+# Boston
 * Downtown
   * Pre-urban-renewal streets restored
   * Beacon Street extended to Scollay Square
