@@ -51,7 +51,7 @@ General
   * Van Ness Street adjusted to align perfectly with eastern Newbury Street.
 
 
-Waltham
+# Waltham
 * Downtown
   * The Common is redone in a neo-classical/baroque design emphasizing symmetry and continuity with approaching roads.
   * Town hall is moved to center of the Common to emphasize symmetry.
@@ -95,11 +95,11 @@ Waltham
   * The ski slope is reopened and extended to the peak.
   * The chairlift and ski slope is expanded to the south so that it connects to the train station on the south for ease of access.
 
-* Brookline
+# Brookline
   * Beacon st retains same trajectory is it had in back bay, cutting a straight line through Brookline.
 
-* Allston
-  * Brigthon Avenue adjusted so it remains centered with its connection to Commonwealth Avenue.
+# Allston
+  * Brighton Avenue adjusted so it remains centered with its connection to Commonwealth Avenue.
   * Train line adjusted to be perfectly parallel with Brighton Avenue and then parallel with the riverfront near the Magazine Street Bridge.
   * Boston Landing train station replaced by Allston Station near the intersection of Harvard Avenue and Cambridge Street.
   * North Harvard Street connected to Harvard Avenue by widening Franklin Street in order to serve as artery from Harvard Square to Coolidge Corner.
@@ -111,7 +111,11 @@ Waltham
   * Thomas Park and Telegraph rd made symmetrical and centered within the grid.
   * West 8th st combined with Telegraph rd to and connected with Malden st via a bridge from the intersection of Old Colony Ave and Dorchester Ave to form a secondary artery/tram line
 
-Cambridge
+# Cambridge
+  * Harvard Square
+    * Harvard
+      * Interior campus adjusted to be perpendicular with Cambridge Street and redesigned to be more symmetrical and neo-classical.
+    * Central plaza on the Common adjusted to be at intersection of the sightlines of Massachusetts Ave and Cambridge st. 
   * MIT
     * Galaxy plaza connects with Dartmouth st from a new bridge over the Charles
   * Cambridgeport
@@ -119,7 +123,7 @@ Cambridge
     * Magazine Street extended by new bridge across Charles to connect with Pleasant Street for artery to Coolidge Corner.
     * Angle of Albany st and adjacent roads made parallel with Vassar st/railway line
 
-Watertown
+# Watertown
   * Watertown Square expanded and extended across the Charles.
   * Watertown Street adjusted to connect directly with Mount Auburn Street at Watertown Square.
   * Spring Street widened and connected to Common Street to serve as artery to Belmont Center.
