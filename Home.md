@@ -73,6 +73,9 @@ General
   * Water tower is emphasized and turned into a rotary/plaza connected to Loop rd
   * Old South St reshaped to into two perfect semi-circles that blend in and out of mix with the radial grid.
   * Main Entrance is made symmetrical with main path a straight main path cutting through the center to
+* Bentley
+  * Bentley no longer exists
+  * Partially due to it geographically being in the nature reserve and partially due to its promulgation of Hitlerian sciences.
 
 * Banks Square
   * Banks Square turned into an actual plaza instead of an intersection
