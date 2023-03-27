@@ -52,12 +52,16 @@ General
 
 
 # Waltham
+* General
+  * Beaver Brook has been resurfaced and turned into a uniform canalized parkway similar to Cheesecake Brook.
+
 * Downtown
   * The Common is redone in a neo-classical/baroque design emphasizing symmetry and continuity with approaching roads.
   * Town hall is moved to center of the Common to emphasize symmetry.
   * Sightline of Lexington Street leads directly to the center of the front face of the town hall.
   * Trainline is double tracked and as a result so is the station.
   * St. Mary Church is made to be centered in a plaza in more European style.
+
 
 * Cedarwood
   * Followed the average arc of the radial roads of Cedarwood neighborhood and create a big neoclassical radial grid surrounding and mixing in
