@@ -1,5 +1,11 @@
 General
 * Architecture
+  * Each block (unless specifically designed otherwise) represents a European style super-building akin to the block in Berlin shown below.
+    * Mixed use
+    * No setbacks
+    * Large central courtyard for greenspace and leisure space.
+    * 6 story height maximum.
+
 * Private automobiles are completely banned.
 
 # Boston
@@ -15,6 +21,7 @@ General
     * Downtown transit hub connecting tram lines, subway lines and train station on North-South rail connector
   * South Station
     * Expanded even beyond old South Station site.
+
 * Back Bay
   * Prudential Center/Hynes Convention Center turned into one giant pedestrian mall building with covered streets similar to Galleria Umberto I in Naples or the old Les Halles in Paris.
 
