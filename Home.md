@@ -124,6 +124,7 @@ General
     * Harvard
       * A Proletarian Cultural Revolution has purged it of the reactionary administration and students.
       * It has been fully proletarianized, decolonized, socialized, and is no longer a den of Fascist Hitlerism.
+      * Multiple campuses have been consolidated into 3 blocks of buildings.
       * Interior campus adjusted to be perpendicular with Cambridge Street and redesigned to be more symmetrical and neo-classical.
     * Central plaza on the Common adjusted to be at intersection of the sightlines of Massachusetts Ave and Cambridge st. 
   * MIT
