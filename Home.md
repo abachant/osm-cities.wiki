@@ -76,6 +76,7 @@ General
 * Bentley
   * Bentley no longer exists
   * Partially due to it geographically being in the nature reserve and partially due to its promulgation of Hitlerian sciences.
+  * Southern campus converted into park.
 
 * Banks Square
   * Banks Square turned into an actual plaza instead of an intersection
@@ -117,6 +118,8 @@ General
 # Cambridge
   * Harvard Square
     * Harvard
+      * A Proletarian Cultural Revolution has purged it of the reactionary administration and students.
+      * It has been fully proletarianized, decolonized, socialized, and is no longer a den of Fascist Hitlerism.
       * Interior campus adjusted to be perpendicular with Cambridge Street and redesigned to be more symmetrical and neo-classical.
     * Central plaza on the Common adjusted to be at intersection of the sightlines of Massachusetts Ave and Cambridge st. 
   * MIT
