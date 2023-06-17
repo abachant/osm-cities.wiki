@@ -64,12 +64,13 @@ Cambridge Center/Harvard Campus as it currently stands
   * Western Hanover Street rerouted through old Sudbury Street to connect with Scollay Square in a more nodal way.
   * Summer Street expanded to Bowdoin Street to connect with Bowdoin Square
   * Faneuil Square
-    * Old European-style plaza as the definitive city center of Boston
+    * Old European-style plaza as the definitive city center and transit hub of Boston
     * Faneuil Square expanded to connect with State Street/Old State House
     * Faneuil Hall Market expanded and adjusted to perfectly align with the center of Faneuil Hall
     * Downtown transit hub connecting tram lines, subway lines, and train station on North-South rail connector
   * South Station
     * Expanded even beyond the old South Station site.
+    * Platforms moved underground to accommodate the North-South link tunnel.
 
 * Back Bay
   * Prudential Center/Hynes Convention Center turned into one giant pedestrian mall building with covered streets similar to Galleria Umberto I in Naples or the old Les Halles in Paris.
@@ -83,8 +84,8 @@ Cambridge Center/Harvard Campus as it currently stands
 | <figcaption>Les Halles</figcaption> |
 
   * Infill for the trainyard that lay beneath it.
-  * Hereford Street moved west to extend Dalton Street and maintain similar length x width ratio of other neighboring blocks
-  * Hemenway Street restored to go all the way to Commonwealth Avenue.
+  * Hereford Street moved west to extend Dalton Street and maintain a similar length x width ratio of other neighboring blocks
+  * Hemenway Street was restored to go all the way to Commonwealth Avenue.
   * Dartmouth Street extended across the Charles by a new bridge to connect with Kendall Square in Cambridge.
   * Columbus Avenue and Huntington Avenue made perfectly parallel and perpendicular streets organized into a more coherent grid.
   * Southwest Corridor train line made to be perfectly in the center of Huntington Avenue and Columbus Avenue.
@@ -113,7 +114,7 @@ Cambridge Center/Harvard Campus as it currently stands
 
 * Downtown
   * The Common is redone in a neo-classical/baroque design emphasizing symmetry and continuity with approaching roads.
-  * Town hall is moved to center of the Common to emphasize symmetry.
+  * Town hall is moved to the center of the Common to emphasize symmetry.
   * Sightline of Lexington Street leads directly to the center of the front face of the town hall.
   * Trainline is double-tracked and as a result, so is the station.
   * St. Mary Church is made to be centered in a plaza in a more European style.
@@ -124,6 +125,7 @@ Cambridge Center/Harvard Campus as it currently stands
   * Even Weston St, which is independent, tastefully mixes in and out of line with the radial grid as passes through.
 
 * Brandeis
+  * Fully socialized and expanded for more housing/other education levels.
   * Brandeis mixes in with the radial plan of Cedarwood.
   * Even the train line's curve is made to follow the curve of Cedarwood's radial plan.
   * The Theatre turned out to be the center of the circle (purely by coincidence too or at least it was close enough that it didn't need to be moved far).
@@ -143,8 +145,8 @@ Cambridge Center/Harvard Campus as it currently stands
   * Maple Street connects to South Street to make the artery connect directly to Banks Square.
     * Something similar was planned and almost done in real life.
     * Example
-  * Radial grid tastefully mixes in with edges of Banks Square especially to form border with Brandeis
-  * Prospect St follows a potential plan for its design and connects with South st at the intersection of Main and Weston to form an emphasized node/plaza.
+  * Radial grid tastefully mixes in with the edges of Banks Square especially to form the border with Brandeis
+  * Prospect St follows a potential plan for its design and connects with South St at the intersection of Main and Weston to form an emphasized node/plaza.
   * Nipper Maher Park is slightly expanded.
   * Riverview Station is revived.
 
@@ -166,14 +168,18 @@ Cambridge Center/Harvard Campus as it currently stands
   * Train line adjusted to be perfectly parallel with Brighton Avenue and then parallel with the riverfront near the Magazine Street Bridge.
   * Boston Landing train station was replaced by Allston Station near the intersection of Harvard Avenue and Cambridge Street.
   * North Harvard Street connected to Harvard Avenue by widening Franklin Street in order to serve as an artery from Harvard Square to Coolidge Corner.
-  * Harvard School of Economic PlanningCampus
+  * Harvard School of Economics 
+    * Turned into the School of Economic Planning and Political Economy.
+    * Creates another circular grid.
+    * The roads serve as the spokes of the grid and all point to the center which is a building in Cambridge with a cupola at the very center of the circle.
+    * John Weeks foot bridge integrates into the curve of the radial grid.
   * Circular design systematized.
   * "The March" runs a straight line from Cambridge's Longfellow Park all the way through the Allston Axis to 
 
 
 * South Boston
-  * Thomas Park and Telegraph rd made symmetrical and centered within the grid.
-  * West 8th st combined with Telegraph rd to and connected with Malden st via a bridge from the intersection of Old Colony Ave and Dorchester Ave to form a secondary artery/tram line
+  * Thomas Park and Telegraph Rd are made symmetrical and centered within the grid.
+  * West 8th St combined with Telegraph Rd to and connected with Malden St via a bridge from the intersection of Old Colony Ave and Dorchester Ave to form a secondary artery/tram line
 
 ## Cambridge
   * Harvard Square
