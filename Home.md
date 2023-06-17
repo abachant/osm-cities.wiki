@@ -11,7 +11,9 @@
 * Major arteries try to go as direct and completely between major nodes
 	* Try to make all routes into one continous road rather than multiple roads
 		* Example
-		* ![[StreetGuidelines.png]]
+| ![image](https://user-images.githubusercontent.com/17188599/210209468-907289a9-931a-4345-972a-96474fb5fd4e.png) |
+| :---: |
+| <figcaption>Les Halles</figcaption> |
 
 # Boston
 ## Boston
@@ -44,19 +46,19 @@
   * Hemenway Street restored to go all the way to Commonwealth Avenue.
   * Dartmouth Street extended across the Charles by a new bridge to connect with Kendall Square in Cambridge.
   * Columbus Avenue and Huntington Avenue made perfectly parallel and perpendicular streets organized into a more coherent grid.
-  * Southwest Corridor trainline made to be perfectly in the center of Huntington Avenue and Columbus Avenue.
-  * Southwest Corridor Park organized into a uniform path.
-  * Streets near Westland Avenue organized into a more coherent grid that is symmetrical with Westland Avenue as their axis.
+  * Southwest Corridor train line made to be perfectly in the center of Huntington Avenue and Columbus Avenue.
+  * Southwest Corridor Park is organized into a uniform path.
+  * Streets near Westland Avenue are organized into a more coherent grid that is symmetrical with Westland Avenue as their axis.
   * Trinity Church moved to be out of the way of Huntington Avenue's right of way.
-  * Storrow Lagoon removed to keep the river front uniform. 
+  * Storrow Lagoon was removed to keep the riverfront uniform. 
 * Fenway-Kenmore
   * Grid of Back Bay extended into Fenway-Kenmore
   * Brookline Ave rerouted to South Huntington Ave
-  * Storrow Drive removed and replaced with waterfront path and the blocks facing it are expanded to the dimensions of the other blocks in the area and are able to actually face the waterfront.
-  * Train line adjusted to be perpendicular with Charlesgate and in the center of Landsdowne Street and Newbury Street
+  * Storrow Drive was removed and replaced with a waterfront path and the blocks facing it are expanded to the dimensions of the other blocks in the area and are able to actually face the waterfront.
+  * Train line adjusted to be perpendicular to Charlesgate and in the center of Landsdowne Street and Newbury Street
   * Back Bay Fens
     * Back Bay Fens expanded.
-    * Westland Gate adjusted to be a symmetrical curved opening.
+    * Westland Gate adjusted to be a symmetrically curved opening.
     * Bowker Overpass and other superfluous roads removed.
     * After reaching Boylston Street the Muddy River is centered within Charlesgate and stylized with lagoons reminiscent of the now removed Storrow Lagoon included a delightful circle/plaza at its intersection with Commonwealth Ave.
   * Brookline Avenue removed.
@@ -78,28 +80,28 @@
 * Cedarwood
   * Followed the average arc of the radial roads of Cedarwood neighborhood and create a big neoclassical radial grid surrounding and mixing in
  with the street.
-  * Even Weston St, which is independent, tastefully mixes in and out of line with radial grid as passes through.
+  * Even Weston St, which is independent, tastefully mixes in and out of line with the radial grid as passes through.
 
 * Brandeis
   * Brandeis mixes in with the radial plan of Cedarwood.
-  * Even the trainline's curve is made to follow the curve of Cedarwood's radial plan.
-  * The Theatre turned out to be the center of the circle (purely by coincidence too or atleast it was close enough that it didn't need to be moved far).
+  * Even the train line's curve is made to follow the curve of Cedarwood's radial plan.
+  * The Theatre turned out to be the center of the circle (purely by coincidence too or at least it was close enough that it didn't need to be moved far).
   * Campus is expanded with new buildings added.
-  * Larger Loop rd that blends in and out of mix with the radial grid.
-  * Water tower is emphasized and turned into a rotary/plaza connected to Loop rd
-  * Old South St reshaped to into two perfect semi-circles that blend in and out of mix with the radial grid.
-  * Main Entrance is made symmetrical with main path a straight main path cutting through the center to
+  * Larger Loop road that blends in and out of and mixes with the radial grid.
+  * Water tower is emphasized and turned into a rotary/plaza connected to Loop road
+  * Old South St reshaped into two perfect semi-circles that blend in and out of and mix with the radial grid.
+  * Main Entrance is made symmetrical with the main path: a straight main path cutting through the center to
 * Bentley
   * Bentley no longer exists.
-  * Partially due to it geographically being in the nature reserve and partially due to its promulgation of Hitlerian sciences.
-  * Southern campus converted into park.
+  * Partially due to it geographically being in the nature reserve but mainly due to its promulgation of Hitlerian sciences.
+  * Southern campus converted into a park.
 
 * Banks Square
   * Banks Square turned into an actual plaza instead of an intersection
   * Becomes a transit hub of tram lines.
   * Maple street connects to South Street to make the artery connect directly to Banks Square.
     * Something similar was planned and almost done in real life.
-    * 
+    * Example
   * Radial grid tastefully mixes in with edges of Banks Square especially to form border with Brandeis
   * Prospect St follows a potential plan for its design and connects with South st at the intersection of Main and Weston to form an emphasized node/plaza.
   * Nipper Maher Park is slightly expanded.
