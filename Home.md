@@ -111,6 +111,7 @@ Cambridge Center/Harvard Campus as it currently stands
 
 ## Waltham
 * General
+  * The northern part of the city has been turned into a depopulated nature reserve/Greenway.
   * Beaver Brook has been resurfaced and turned into a uniform canalized parkway similar to Cheesecake Brook.
 
 * Downtown
