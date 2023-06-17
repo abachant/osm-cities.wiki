@@ -1,4 +1,25 @@
 # General
+* ## Photos
+  * Current city as it stands compared with my designs
+
+![My Cambridge](https://github.com/abachant/osm-cities/assets/17188599/2b4cfcca-f3ff-437b-b287-8b5b505aec87)
+![Current Cambridge](https://github.com/abachant/osm-cities/assets/17188599/2c7c946c-1ccb-463e-9998-14af175138fd)
+![My Downtown Boston](https://github.com/abachant/osm-cities/assets/17188599/770c11f2-d97e-47db-a045-a09e08d58729)
+![Current Downtown Boston](https://github.com/abachant/osm-cities/assets/17188599/04160f09-43cb-4fb3-a15b-6d4c025eb157)
+![Screen Shot 2023-06-17 at 3 32 42 PM](https://github.com/abachant/osm-cities/assets/17188599/3efd47b8-21ab-4fef-89e6-4ef364a98f9a)
+![My Brandeis/South Side](https://github.com/abachant/osm-cities/assets/17188599/98e25421-3c31-44b3-a478-e15e8878166e)
+![Current Brandeis/South Side](https://github.com/abachant/osm-cities/assets/17188599/07fe69ee-9803-4a62-a3fd-ae7ce96cd592)
+![My Downtown Waltham](https://github.com/abachant/osm-cities/assets/17188599/fc77d0a9-b9b1-4e6e-8afa-73ec986ca2ea)
+![Current Downtown Waltham](https://github.com/abachant/osm-cities/assets/17188599/0913090f-b619-4a8e-ab99-cd90fd6db923)
+![My Harvard](https://github.com/abachant/osm-cities/assets/17188599/e6581378-0bf9-419d-be3a-5fad9585f117)
+![Current Harvard](https://github.com/abachant/osm-cities/assets/17188599/785eaee6-b65a-4a12-bad6-348b06b3e756)
+
+
+
+
+
+
+
 * ## Architecture
   * Each block (unless specifically designed otherwise) represents a European-style super-building akin to the block in Berlin shown below.
     * Mixed use
