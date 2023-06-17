@@ -2,8 +2,45 @@
 * ## Photos
   * Current city as it stands compared with my designs
 
-![My Cambridge](https://github.com/abachant/osm-cities/assets/17188599/2b4cfcca-f3ff-437b-b287-8b5b505aec87)
-![Current Cambridge](https://github.com/abachant/osm-cities/assets/17188599/2c7c946c-1ccb-463e-9998-14af175138fd)
+|  |
+| :---: |
+| <figcaption>A diagram of the new Charles Riverfront Promenade</figcaption> |
+
+
+| ![My Cambridge](https://github.com/abachant/osm-cities/assets/17188599/2b4cfcca-f3ff-437b-b287-8b5b505aec87) |
+| :---: |
+| <figcaption>My Cambridge</figcaption> |
+
+| ![Current Cambridge](https://github.com/abachant/osm-cities/assets/17188599/2c7c946c-1ccb-463e-9998-14af175138fd) |
+| :---: |
+| <figcaption>Cambridge as it stands today</figcaption> |
+
+|  |
+| :---: |
+| <figcaption>My downtown Boston</figcaption> |
+
+|  |
+| :---: |
+| <figcaption>Downtown Boston as it stands today</figcaption> |
+
+|  |
+| :---: |
+| <figcaption>A diagram of the new Charles Riverfront Promenade</figcaption> |
+
+|  |
+| :---: |
+| <figcaption>A diagram of the new Charles Riverfront Promenade</figcaption> |
+
+|  |
+| :---: |
+| <figcaption>A diagram of the new Charles Riverfront Promenade</figcaption> |
+
+|  |
+| :---: |
+| <figcaption>A diagram of the new Charles Riverfront Promenade</figcaption> |
+
+
+
 ![My Downtown Boston](https://github.com/abachant/osm-cities/assets/17188599/770c11f2-d97e-47db-a045-a09e08d58729)
 ![Current Downtown Boston](https://github.com/abachant/osm-cities/assets/17188599/04160f09-43cb-4fb3-a15b-6d4c025eb157)
 ![Screen Shot 2023-06-17 at 3 32 42 PM](https://github.com/abachant/osm-cities/assets/17188599/3efd47b8-21ab-4fef-89e6-4ef364a98f9a)
@@ -13,8 +50,7 @@
 ![Current Downtown Waltham](https://github.com/abachant/osm-cities/assets/17188599/0913090f-b619-4a8e-ab99-cd90fd6db923)
 ![My Harvard](https://github.com/abachant/osm-cities/assets/17188599/e6581378-0bf9-419d-be3a-5fad9585f117)
 ![Current Harvard](https://github.com/abachant/osm-cities/assets/17188599/785eaee6-b65a-4a12-bad6-348b06b3e756)
-
-
+![Current Harvards](https://github.com/abachant/osm-cities/assets/17188599/d004e3ca-2ce6-451c-9caa-dda85d71784e)
 
 
 
@@ -97,8 +133,8 @@
   * The Common is redone in a neo-classical/baroque design emphasizing symmetry and continuity with approaching roads.
   * Town hall is moved to center of the Common to emphasize symmetry.
   * Sightline of Lexington Street leads directly to the center of the front face of the town hall.
-  * Trainline is double-tracked and as a result so is the station.
-  * St. Mary Church is made to be centered in a plaza in more European style.
+  * Trainline is double-tracked and as a result, so is the station.
+  * St. Mary Church is made to be centered in a plaza in a more European style.
 
 * Cedarwood
   * Followed the average arc of the radial roads of Cedarwood neighborhood and create a big neoclassical radial grid surrounding and mixing in
@@ -141,13 +177,13 @@
   * The chairlift and ski slope are expanded to the south so that it connects to the train station in the south for ease of access.
 
 ## Brookline
-  * Beacon St retains the same trajectory is it had in back bay, cutting a straight line through Brookline.
+  * Beacon St retains the same trajectory it had in Back Bay, cutting a straight line through Brookline.
 
 ## Allston
   * Brighton Avenue adjusted so it remains centered with its connection to Commonwealth Avenue.
   * Train line adjusted to be perfectly parallel with Brighton Avenue and then parallel with the riverfront near the Magazine Street Bridge.
   * Boston Landing train station was replaced by Allston Station near the intersection of Harvard Avenue and Cambridge Street.
-  * North Harvard Street connected to Harvard Avenue by widening Franklin Street in order to serve as artery from Harvard Square to Coolidge Corner.
+  * North Harvard Street connected to Harvard Avenue by widening Franklin Street in order to serve as an artery from Harvard Square to Coolidge Corner.
   * Harvard School of Economic PlanningCampus
   * Circular design systematized.
   * "The March" runs a straight line from Cambridge's Longfellow Park all the way through the Allston Axis to 
@@ -169,7 +205,7 @@
     * Galaxy Plaza connects with Dartmouth st from a new bridge over the Charles
   * Cambridgeport
     * Entire grid has been normalized to be perfectly perpendicular and parallel
-    * Magazine Street extended by a new bridge across Charles to connect with Pleasant Street for artery to Coolidge Corner.
+    * Magazine Street extended by a new bridge across Charles to connect with Pleasant Street for the artery to Coolidge Corner.
     * Angle of Albany St and adjacent roads made parallel with Vassar St/railway line
 
 ## Watertown
