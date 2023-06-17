@@ -198,10 +198,11 @@
 ## Charles River
 * Channelized evenly
 * To maximize pedestrian space and greenspace it follows this street design:
-* Dams removed for better ecological health
+* Dams removed for better ecological health. 
 
-![charles-river-promenade](https://github.com/abachant/osm-cities/assets/17188599/553c8a0d-8d16-481b-9597-47742fe921ff)
-
+| ![charles-river-promenade](https://github.com/abachant/osm-cities/assets/17188599/553c8a0d-8d16-481b-9597-47742fe921ff) |
+| :---: |
+| <figcaption>A diagram of the new Charles Riverfront Promenade</figcaption> |
 
 
 
