@@ -71,6 +71,7 @@ Cambridge Center/Harvard Campus as it currently stands
   * South Station
     * Expanded even beyond the old South Station site.
     * Platforms moved underground to accommodate the North-South link tunnel.
+  * Bullfinch's Triangle is made to be perfectly symmetrical and isosceles rather than scalene.
 
 * Back Bay
   * Prudential Center/Hynes Convention Center turned into one giant pedestrian mall building with covered streets similar to Galleria Umberto I in Naples or the old Les Halles in Paris.
