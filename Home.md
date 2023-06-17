@@ -2,29 +2,42 @@
 * ## Photos
   * Current city as it stands compared with my designs
 
-
+<figcaption>My Cambridge</figcaption>
 ![My Cambridge](https://github.com/abachant/osm-cities/assets/17188599/2b4cfcca-f3ff-437b-b287-8b5b505aec87)
-| <figcaption>My Cambridge</figcaption> |
 
+<figcaption>Cambridge as it stands today</figcaption>
 ![Current Cambridge](https://github.com/abachant/osm-cities/assets/17188599/2c7c946c-1ccb-463e-9998-14af175138fd)
-| <figcaption>Cambridge as it stands today</figcaption> |
 
 
+<figcaption>My Downtown Boston</figcaption>
 ![My Downtown Boston](https://github.com/abachant/osm-cities/assets/17188599/770c11f2-d97e-47db-a045-a09e08d58729)
+
+<figcaption>Downtown Boston as it stands today</figcaption>
 ![Current Downtown Boston](https://github.com/abachant/osm-cities/assets/17188599/04160f09-43cb-4fb3-a15b-6d4c025eb157)
 
+<figcaption>My Greater Waltham</figcaption>
 ![Screen Shot 2023-06-17 at 3 32 42 PM](https://github.com/abachant/osm-cities/assets/17188599/3efd47b8-21ab-4fef-89e6-4ef364a98f9a)
+
+<figcaption>Greater Waltham as it stands today</figcaption>
 ![My Brandeis/South Side](https://github.com/abachant/osm-cities/assets/17188599/98e25421-3c31-44b3-a478-e15e8878166e)
+
+<figcaption>My Brandeis/South Side</figcaption>
 ![Current Brandeis/South Side](https://github.com/abachant/osm-cities/assets/17188599/07fe69ee-9803-4a62-a3fd-ae7ce96cd592)
+
+<figcaption>Brandeis/South Side as it stands today</figcaption>
 ![My Downtown Waltham](https://github.com/abachant/osm-cities/assets/17188599/fc77d0a9-b9b1-4e6e-8afa-73ec986ca2ea)
+
+<figcaption>My Downtown Waltham</figcaption>
 ![Current Downtown Waltham](https://github.com/abachant/osm-cities/assets/17188599/0913090f-b619-4a8e-ab99-cd90fd6db923)
+
+<figcaption>Downtown Waltham as it stands</figcaption>
 ![My Harvard](https://github.com/abachant/osm-cities/assets/17188599/e6581378-0bf9-419d-be3a-5fad9585f117)
+
+<figcaption>My Cambridge Center/Harvard Campus</figcaption>
 ![Current Harvard](https://github.com/abachant/osm-cities/assets/17188599/785eaee6-b65a-4a12-bad6-348b06b3e756)
+
+<figcaption>Cambridge Center/Harvard Campus as it currently stands</figcaption>
 ![Current Harvards](https://github.com/abachant/osm-cities/assets/17188599/d004e3ca-2ce6-451c-9caa-dda85d71784e)
-
-
-
-
 
 * ## Architecture
   * Each block (unless specifically designed otherwise) represents a European-style super-building akin to the block in Berlin shown below.
