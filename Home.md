@@ -1,34 +1,36 @@
 # General
 * ## Architecture
-  * Each block (unless specifically designed otherwise) represents a European style super-building akin to the block in Berlin shown below.
+  * Each block (unless specifically designed otherwise) represents a European-style super-building akin to the block in Berlin shown below.
     * Mixed use
     * No setbacks
     * Large central courtyard for greenspace and leisure space.
-    * 6 story height maximum.
+    * 6-story height maximum.
+    * Essentially classic Paris.
+
 * Private automobiles are completely banned.
 * Cul-de-sac avoided as much as possible
 * Pritoritize connectivity of Streets
 * Major arteries try to go as direct and completely between major nodes
-	* Try to make all routes into one continous road rather than multiple roads
-		* Example
-| ![image](https://user-images.githubusercontent.com/17188599/210209468-907289a9-931a-4345-972a-96474fb5fd4e.png) |
+	* Try to make all routes into one continuous road rather than multiple roads. 
+
+| ![StreetGuidelines](https://github.com/abachant/osm-cities/assets/17188599/67a5f5f9-9c50-44b1-b4ad-65c2dd7497ea) |
 | :---: |
-| <figcaption>Les Halles</figcaption> |
+| <figcaption>The reverse of this guideline</figcaption> |
 
 # Boston
 ## Boston
 * Downtown
   * Pre-urban-renewal streets restored.
   * Beacon Street extended to Scollay Square
-  * Western Hanover Street rerouted through old Sudbury Street to connect with Scollay Square in more nodal way.
+  * Western Hanover Street rerouted through old Sudbury Street to connect with Scollay Square in a more nodal way.
   * Summer Street expanded to Bowdoin Street to connect with Bowdoin Square
   * Faneuil Square
-    * Old European style plaza as the definitive city center of Boston
+    * Old European-style plaza as the definitive city center of Boston
     * Faneuil Square expanded to connect with State Street/Old State House
     * Faneuil Hall Market expanded and adjusted to perfectly align with the center of Faneuil Hall
-    * Downtown transit hub connecting tram lines, subway lines and train station on North-South rail connector
+    * Downtown transit hub connecting tram lines, subway lines, and train station on North-South rail connector
   * South Station
-    * Expanded even beyond old South Station site.
+    * Expanded even beyond the old South Station site.
 
 * Back Bay
   * Prudential Center/Hynes Convention Center turned into one giant pedestrian mall building with covered streets similar to Galleria Umberto I in Naples or the old Les Halles in Paris.
@@ -60,9 +62,9 @@
     * Back Bay Fens expanded.
     * Westland Gate adjusted to be a symmetrically curved opening.
     * Bowker Overpass and other superfluous roads removed.
-    * After reaching Boylston Street the Muddy River is centered within Charlesgate and stylized with lagoons reminiscent of the now removed Storrow Lagoon included a delightful circle/plaza at its intersection with Commonwealth Ave.
+    * After reaching Boylston Street the Muddy River is centered within Charlesgate and stylized with lagoons reminiscent of the now removed Storrow Lagoon including a delightful circle/plaza at its intersection with Commonwealth Ave.
   * Brookline Avenue removed.
-  * Boylston Street rerouted to head along similar path of Brookline Avenue but instead connect down to South Huntington Avenue.
+  * Boylston Street rerouted to head along a similar path of Brookline Avenue but instead connect down to South Huntington Avenue.
   * Van Ness Street adjusted to align perfectly with eastern Newbury Street.
 
 
@@ -74,7 +76,7 @@
   * The Common is redone in a neo-classical/baroque design emphasizing symmetry and continuity with approaching roads.
   * Town hall is moved to center of the Common to emphasize symmetry.
   * Sightline of Lexington Street leads directly to the center of the front face of the town hall.
-  * Trainline is double tracked and as a result so is the station.
+  * Trainline is double-tracked and as a result so is the station.
   * St. Mary Church is made to be centered in a plaza in more European style.
 
 * Cedarwood
@@ -99,7 +101,7 @@
 * Banks Square
   * Banks Square turned into an actual plaza instead of an intersection
   * Becomes a transit hub of tram lines.
-  * Maple street connects to South Street to make the artery connect directly to Banks Square.
+  * Maple Street connects to South Street to make the artery connect directly to Banks Square.
     * Something similar was planned and almost done in real life.
     * Example
   * Radial grid tastefully mixes in with edges of Banks Square especially to form border with Brandeis
@@ -109,21 +111,21 @@
 
 * Prospect Park
   * Prospect Park is expanded to Winter Street on the North.
-  * Bear Hill Road is adjusted to connect to Wyman Street and the intersection of Main Street and Stow Street. 
+  * Bear Hill Road is adjusted to connect Wyman Street and the intersection of Main Street and Stow Street. 
   * Bear Hill Road becomes the western bounds of Prospect Park.
   * The hill was never excavated along Border Road and maintained its natural topography.
   * Summit Avenue is extended from Cedarwood to serve as the eastern bounds of Prospect Park by following the topography of the mountain to keep all relatively flat areas as part of the city and the hilly sections are ceded to Prospect Park.
   * Totten Pond Road no longer exists and wasn't excavated from the hill.
   * The ski slope is reopened and extended to the peak.
-  * The chairlift and ski slope is expanded to the south so that it connects to the train station on the south for ease of access.
+  * The chairlift and ski slope are expanded to the south so that it connects to the train station in the south for ease of access.
 
 ## Brookline
-  * Beacon st retains same trajectory is it had in back bay, cutting a straight line through Brookline.
+  * Beacon St retains the same trajectory is it had in back bay, cutting a straight line through Brookline.
 
 ## Allston
   * Brighton Avenue adjusted so it remains centered with its connection to Commonwealth Avenue.
   * Train line adjusted to be perfectly parallel with Brighton Avenue and then parallel with the riverfront near the Magazine Street Bridge.
-  * Boston Landing train station replaced by Allston Station near the intersection of Harvard Avenue and Cambridge Street.
+  * Boston Landing train station was replaced by Allston Station near the intersection of Harvard Avenue and Cambridge Street.
   * North Harvard Street connected to Harvard Avenue by widening Franklin Street in order to serve as artery from Harvard Square to Coolidge Corner.
   * Harvard School of Economic PlanningCampus
   * Circular design systematized.
@@ -141,23 +143,23 @@
       * It has been fully proletarianized, decolonized, socialized, and is no longer a den of Fascist Hitlerism.
       * Multiple campuses have been consolidated into 3 blocks of buildings.
       * Interior campus adjusted to be perpendicular with Cambridge Street and redesigned to be more symmetrical and neo-classical.
-    * Central plaza on the Common adjusted to be at intersection of the sightlines of Massachusetts Ave and Cambridge st. 
+    * Central plaza on the Common adjusted to be at the intersection of the sightlines of Massachusetts Ave and Cambridge st. 
   * MIT
-    * Galaxy plaza connects with Dartmouth st from a new bridge over the Charles
+    * Galaxy Plaza connects with Dartmouth st from a new bridge over the Charles
   * Cambridgeport
-    * Entire grid as been normalized to be perfectly perpendicular and parallel
-    * Magazine Street extended by new bridge across Charles to connect with Pleasant Street for artery to Coolidge Corner.
-    * Angle of Albany st and adjacent roads made parallel with Vassar st/railway line
+    * Entire grid has been normalized to be perfectly perpendicular and parallel
+    * Magazine Street extended by a new bridge across Charles to connect with Pleasant Street for artery to Coolidge Corner.
+    * Angle of Albany St and adjacent roads made parallel with Vassar St/railway line
 
 ## Watertown
   * Watertown Square expanded and extended across the Charles.
   * Watertown Street adjusted to connect directly with Mount Auburn Street at Watertown Square.
-  * Spring Street widened and connected to Common Street to serve as artery to Belmont Center.
-  * Grids of western Watertown organized into more rational pattern.
-  * Orchard Street moved to create a more triangular square at the intersection with Belmont Street and Lexington Street.
-  * Orchard Street also extend eastward to Walnut Street to connect with School Street near Arsenal Street.
+  * Spring Street widened and connected to Common Street to serve as an artery to Belmont Center.
+  * Grids of western Watertown organized into a more rational pattern.
+  * Orchard Street moved to create a more triangular square at the intersection of Belmont Street and Lexington Street.
+  * Orchard Street also extends eastward to Walnut Street to connect with School Street near Arsenal Street.
   * School Street rerouted through and combined with Lewis Road to serve as a continuous artery to Belmont Center.
-  * School Street extend across the river the connect with Bigelow Street to serve as artery to Oak Square.
+  * School Street extends across the river the connect with Bigelow Street to serve as an artery to Oak Square.
   * North Beacon Street straightened to give more room for the riverfront path.
 
 ## Belmont
@@ -167,8 +169,9 @@
 
 ## Route 128/Greater Boston Ring Road
   * Instead of being a highway, Route 128 is made to be an arterial ring road that connects the hubs of the suburbs surrounding downtown.
-  * Forms the general border of the Greater Boston.
-  * | Outline (North to South) |
+  * Forms the general border of Greater Boston.  
+
+| Outline (North to South) |
 | :---: |
 | Nahant |
 | Lynn |
@@ -196,8 +199,9 @@
 * Channelized evenly
 * To maximize pedestrian space and greenspace it follows this street design:
 * Dams removed for better ecological health
-* ![[charles-river-promenade.png]]
-* 
+
+![charles-river-promenade](https://github.com/abachant/osm-cities/assets/17188599/553c8a0d-8d16-481b-9597-47742fe921ff)
+
 
 
 
@@ -205,3 +209,5 @@
 # Chicago
 # Los Angeles
 # San Francisco
+# Berlin
+# Paris
