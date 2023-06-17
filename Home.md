@@ -1,18 +1,24 @@
-General
-* Architecture
+# General
+* ## Architecture
   * Each block (unless specifically designed otherwise) represents a European style super-building akin to the block in Berlin shown below.
     * Mixed use
     * No setbacks
     * Large central courtyard for greenspace and leisure space.
     * 6 story height maximum.
-
 * Private automobiles are completely banned.
+* Cul-de-sac avoided as much as possible
+* Pritoritize connectivity of Streets
+* Major arteries try to go as direct and completely between major nodes
+	* Try to make all routes into one continous road rather than multiple roads
+		* Example
+		* ![[StreetGuidelines.png]]
 
 # Boston
+## Boston
 * Downtown
-  * Pre-urban-renewal streets restored
+  * Pre-urban-renewal streets restored.
   * Beacon Street extended to Scollay Square
-  * Western Hanover Street rerouted through old Sudbury Street to connect with Scollay Square in more nodal way
+  * Western Hanover Street rerouted through old Sudbury Street to connect with Scollay Square in more nodal way.
   * Summer Street expanded to Bowdoin Street to connect with Bowdoin Square
   * Faneuil Square
     * Old European style plaza as the definitive city center of Boston
@@ -58,7 +64,7 @@ General
   * Van Ness Street adjusted to align perfectly with eastern Newbury Street.
 
 
-# Waltham
+## Waltham
 * General
   * Beaver Brook has been resurfaced and turned into a uniform canalized parkway similar to Cheesecake Brook.
 
@@ -68,7 +74,6 @@ General
   * Sightline of Lexington Street leads directly to the center of the front face of the town hall.
   * Trainline is double tracked and as a result so is the station.
   * St. Mary Church is made to be centered in a plaza in more European style.
-
 
 * Cedarwood
   * Followed the average arc of the radial roads of Cedarwood neighborhood and create a big neoclassical radial grid surrounding and mixing in
@@ -85,13 +90,13 @@ General
   * Old South St reshaped to into two perfect semi-circles that blend in and out of mix with the radial grid.
   * Main Entrance is made symmetrical with main path a straight main path cutting through the center to
 * Bentley
-  * Bentley no longer exists
+  * Bentley no longer exists.
   * Partially due to it geographically being in the nature reserve and partially due to its promulgation of Hitlerian sciences.
   * Southern campus converted into park.
 
 * Banks Square
   * Banks Square turned into an actual plaza instead of an intersection
-  * Becomes a transit hub of tram
+  * Becomes a transit hub of tram lines.
   * Maple street connects to South Street to make the artery connect directly to Banks Square.
     * Something similar was planned and almost done in real life.
     * 
@@ -110,23 +115,24 @@ General
   * The ski slope is reopened and extended to the peak.
   * The chairlift and ski slope is expanded to the south so that it connects to the train station on the south for ease of access.
 
-# Brookline
+## Brookline
   * Beacon st retains same trajectory is it had in back bay, cutting a straight line through Brookline.
 
-# Allston
+## Allston
   * Brighton Avenue adjusted so it remains centered with its connection to Commonwealth Avenue.
   * Train line adjusted to be perfectly parallel with Brighton Avenue and then parallel with the riverfront near the Magazine Street Bridge.
   * Boston Landing train station replaced by Allston Station near the intersection of Harvard Avenue and Cambridge Street.
   * North Harvard Street connected to Harvard Avenue by widening Franklin Street in order to serve as artery from Harvard Square to Coolidge Corner.
-  * Harvard Campus
-    * Circular design systematized.
+  * Harvard School of Economic PlanningCampus
+  * Circular design systematized.
+  * "The March" runs a straight line from Cambridge's Longfellow Park all the way through the Allston Axis to 
 
 
 * South Boston
   * Thomas Park and Telegraph rd made symmetrical and centered within the grid.
   * West 8th st combined with Telegraph rd to and connected with Malden st via a bridge from the intersection of Old Colony Ave and Dorchester Ave to form a secondary artery/tram line
 
-# Cambridge
+## Cambridge
   * Harvard Square
     * Harvard
       * A Proletarian Cultural Revolution has purged it of the reactionary administration and students.
@@ -141,7 +147,7 @@ General
     * Magazine Street extended by new bridge across Charles to connect with Pleasant Street for artery to Coolidge Corner.
     * Angle of Albany st and adjacent roads made parallel with Vassar st/railway line
 
-# Watertown
+## Watertown
   * Watertown Square expanded and extended across the Charles.
   * Watertown Street adjusted to connect directly with Mount Auburn Street at Watertown Square.
   * Spring Street widened and connected to Common Street to serve as artery to Belmont Center.
@@ -152,11 +158,15 @@ General
   * School Street extend across the river the connect with Bigelow Street to serve as artery to Oak Square.
   * North Beacon Street straightened to give more room for the riverfront path.
 
-# Route 128/Greater Boston Ring Road
+## Belmont
+* Downtown square moved to a rotary right on the edge of the woods to the north.
+* Waverly Square improved
+	* 
+
+## Route 128/Greater Boston Ring Road
   * Instead of being a highway, Route 128 is made to be an arterial ring road that connects the hubs of the suburbs surrounding downtown.
   * Forms the general border of the Greater Boston.
-
-| Outline (North to South) |
+  * | Outline (North to South) |
 | :---: |
 | Nahant |
 | Lynn |
@@ -180,8 +190,16 @@ General
 | Houghs Neck |
 | Nut Island |
 
+## Charles River
+* Channelized evenly
+* To maximize pedestrian space and greenspace it follows this street design:
+* Dams removed for better ecological health
+* ![[charles-river-promenade.png]]
+* 
 
-  
 
 
-
+# Providence
+# Chicago
+# Los Angeles
+# San Francisco
